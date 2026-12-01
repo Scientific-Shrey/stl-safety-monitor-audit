@@ -1,0 +1,84 @@
+{
+ "rows": [
+  {
+   "method": "Paper's method (paper protocol)",
+   "paper_f1": "0.99 \u00b1 0.01",
+   "fair_f1": "0.29 \u00b1 0.00",
+   "fair_auc": "0.50 \u00b1 0.00",
+   "online_f1": "0.29 \u00b1 0.00",
+   "online_auc": "0.50 \u00b1 0.00",
+   "caught_early": "1.00 \u00b1 0.00",
+   "lead_s": "24.00 \u00b1 0.00",
+   "safe_fa": "1.00 \u00b1 0.00",
+   "safe_time": "0.96 \u00b1 0.03",
+   "theta0_safe_fa": "1.00 \u00b1 0.00",
+   "theta0_online_f1": "0.29 \u00b1 0.00"
+  },
+  {
+   "method": "Paper grammar, length-matched data",
+   "paper_f1": "0.50 \u00b1 0.09",
+   "fair_f1": "0.50 \u00b1 0.04",
+   "fair_auc": "0.75 \u00b1 0.03",
+   "online_f1": "0.35 \u00b1 0.05",
+   "online_auc": "0.59 \u00b1 0.05",
+   "caught_early": "0.57 \u00b1 0.24",
+   "lead_s": "7.40 \u00b1 7.48",
+   "safe_fa": "0.38 \u00b1 0.34",
+   "safe_time": "0.22 \u00b1 0.34",
+   "theta0_safe_fa": "0.61 \u00b1 0.10",
+   "theta0_online_f1": "0.28 \u00b1 0.02"
+  },
+  {
+   "method": "Ours: past-time + online-aware",
+   "paper_f1": "0.66 \u00b1 0.03",
+   "fair_f1": "0.59 \u00b1 0.03",
+   "fair_auc": "0.81 \u00b1 0.05",
+   "online_f1": "0.40 \u00b1 0.02",
+   "online_auc": "0.63 \u00b1 0.02",
+   "caught_early": "0.38 \u00b1 0.05",
+   "lead_s": "3.24 \u00b1 0.21",
+   "safe_fa": "0.10 \u00b1 0.04",
+   "safe_time": "0.01 \u00b1 0.00",
+   "theta0_safe_fa": "0.70 \u00b1 0.09",
+   "theta0_online_f1": "0.29 \u00b1 0.02"
+  },
+  {
+   "method": "Ours + 5-step moving average",
+   "paper_f1": "0.65 \u00b1 0.03",
+   "fair_f1": "0.59 \u00b1 0.04",
+   "fair_auc": "0.80 \u00b1 0.05",
+   "online_f1": "0.40 \u00b1 0.02",
+   "online_auc": "0.63 \u00b1 0.02",
+   "caught_early": "0.37 \u00b1 0.04",
+   "lead_s": "3.25 \u00b1 0.23",
+   "safe_fa": "0.10 \u00b1 0.02",
+   "safe_time": "0.01 \u00b1 0.00",
+   "theta0_safe_fa": "0.69 \u00b1 0.08",
+   "theta0_online_f1": "0.29 \u00b1 0.01"
+  },
+  {
+   "method": "Boosted trees (not interpretable)",
+   "paper_f1": "0.72 \u00b1 0.02",
+   "fair_f1": "0.68 \u00b1 0.01",
+   "fair_auc": "0.86 \u00b1 0.00",
+   "online_f1": "0.53 \u00b1 0.02",
+   "online_auc": "0.69 \u00b1 0.00",
+   "caught_early": "0.47 \u00b1 0.02",
+   "lead_s": "2.67 \u00b1 0.12",
+   "safe_fa": "0.06 \u00b1 0.01",
+   "safe_time": "0.00 \u00b1 0.00",
+   "theta0_safe_fa": "0.63 \u00b1 0.02",
+   "theta0_online_f1": "0.31 \u00b1 0.00"
+  }
+ ],
+ "length_only": {
+  "length_threshold": 385,
+  "paper_f1": 1.0,
+  "paper_auc": 1.0,
+  "fair_f1": 0.2876712328767123,
+  "fair_fpr": 1.0,
+  "recall": 1.0,
+  "always_alarm_f1": 0.2876712328767123,
+  "online": "not applicable (needs the judgement time)"
+ }
+}

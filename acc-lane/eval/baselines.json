@@ -1,0 +1,10 @@
+{
+ "length_threshold": 385,
+ "paper_f1": 1.0,
+ "paper_auc": 1.0,
+ "fair_f1": 0.2876712328767123,
+ "fair_fpr": 1.0,
+ "recall": 1.0,
+ "always_alarm_f1": 0.2876712328767123,
+ "online": "not applicable (needs the judgement time)"
+}

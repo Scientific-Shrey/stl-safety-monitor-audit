@@ -1,0 +1,2222 @@
+[
+ {
+  "case": "lead_follower",
+  "method": "shipped",
+  "label": "Paper's shipped monitors",
+  "theta0:paper_f1": [
+   0.8375457686182811,
+   0.12326220633343676
+  ],
+  "theta0:paper_fpr": [
+   2.8,
+   2.08806130178211
+  ],
+  "theta0:fair_f1": [
+   0.4461100317121295,
+   0.14249894625178675
+  ],
+  "theta0:fair_fpr": [
+   0.4655195061079732,
+   0.32737866884192623
+  ],
+  "theta0:fair_recall": [
+   0.7695652173913045,
+   0.18210766323302147
+  ],
+  "theta0:fair_auc": [
+   0.5833084585164835,
+   0.06489304542034102
+  ],
+  "theta0:online_caught_any": [
+   0.9565217391304348,
+   0.08719773308110913
+  ],
+  "theta0:online_caught_h_early": [
+   0.8942028985507247,
+   0.20082271448943326
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.8159420289855074,
+   0.046308826981653506
+  ],
+  "theta0:online_sustained_s_median": [
+   7.464,
+   3.8109347934594733
+  ],
+  "theta0:online_lead_s_median": [
+   9.327000000000002,
+   4.035834610089962
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.8012084592145016,
+   0.397583081570997
+  ],
+  "theta0:online_safe_frac_time": [
+   0.4268192129194167,
+   0.26115099597563657
+  ],
+  "theta0:online_f1": [
+   0.36382483188453335,
+   0.14190588447895233
+  ],
+  "theta0:online_auc": [
+   0.5462301326678051,
+   0.09794532213710408
+  ],
+  "theta_fair:paper_f1": [
+   0.792532780113749,
+   0.12550262729561532
+  ],
+  "theta_fair:paper_fpr": [
+   12.2,
+   23.671924298628532
+  ],
+  "theta_fair:fair_f1": [
+   0.44396602682712294,
+   0.14610523374355133
+  ],
+  "theta_fair:fair_fpr": [
+   0.4731643241823198,
+   0.3356621499509004
+  ],
+  "theta_fair:fair_recall": [
+   0.7681159420289856,
+   0.18124635595204033
+  ],
+  "theta_fair:fair_auc": [
+   0.5833084585164835,
+   0.06489304542034102
+  ],
+  "theta_fair:online_caught_any": [
+   1.0,
+   0.0
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.9985507246376812,
+   0.004347826086956508
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.8086956521739129,
+   0.07298364238848795
+  ],
+  "theta_fair:online_sustained_s_median": [
+   8.0585,
+   5.556449878294592
+  ],
+  "theta_fair:online_lead_s_median": [
+   13.55,
+   2.335893833203898
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   1.0,
+   0.0
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.5202738443913271,
+   0.28965614720224814
+  ],
+  "theta_fair:online_f1": [
+   0.29387859238605507,
+   0.0010934339292548113
+  ],
+  "theta_fair:online_auc": [
+   0.5462301326678051,
+   0.09794532213710408
+  ],
+  "theta_online:paper_f1": [
+   0.6729304843304843,
+   0.2480404185484521
+  ],
+  "theta_online:paper_fpr": [
+   1.1,
+   2.118962010041709
+  ],
+  "theta_online:fair_f1": [
+   0.31838688456755115,
+   0.18140795013692365
+  ],
+  "theta_online:fair_fpr": [
+   0.46416655720478134,
+   0.3277553157180564
+  ],
+  "theta_online:fair_recall": [
+   0.5594202898550724,
+   0.23594274115905764
+  ],
+  "theta_online:fair_auc": [
+   0.5833084585164835,
+   0.06489304542034102
+  ],
+  "theta_online:online_caught_any": [
+   0.9159420289855073,
+   0.1681159420289855
+  ],
+  "theta_online:online_caught_h_early": [
+   0.8913043478260869,
+   0.20661706419396017
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.39275362318840584,
+   0.1610522529719954
+  ],
+  "theta_online:online_sustained_s_median": [
+   6.8965000000000005,
+   4.034909571477408
+  ],
+  "theta_online:online_lead_s_median": [
+   9.242,
+   4.193959465707794
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.8012084592145016,
+   0.397583081570997
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.4256435703629317,
+   0.260906427845103
+  ],
+  "theta_online:online_f1": [
+   0.3612240992838008,
+   0.13670475321829753
+  ],
+  "theta_online:online_auc": [
+   0.5462301326678051,
+   0.09794532213710408
+  ]
+ },
+ {
+  "case": "lead_follower",
+  "method": "paper_matched",
+  "label": "Paper grammar, length-matched data",
+  "theta0:paper_f1": [
+   0.6432782408915365,
+   0.029301535802573636
+  ],
+  "theta0:paper_fpr": [
+   7.9,
+   10.931148155614762
+  ],
+  "theta0:fair_f1": [
+   0.6515295543633289,
+   0.021514106936624196
+  ],
+  "theta0:fair_fpr": [
+   0.0190989097596217,
+   0.029524029528246138
+  ],
+  "theta0:fair_recall": [
+   0.5260869565217391,
+   0.056148900370465264
+  ],
+  "theta0:fair_auc": [
+   0.7587400080335501,
+   0.07473034463058657
+  ],
+  "theta0:online_caught_any": [
+   0.8304347826086957,
+   0.1059161529889476
+  ],
+  "theta0:online_caught_h_early": [
+   0.626086956521739,
+   0.19246464117140902
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.772463768115942,
+   0.06450496546164605
+  ],
+  "theta0:online_sustained_s_median": [
+   1.948,
+   0.40463069582027505
+  ],
+  "theta0:online_lead_s_median": [
+   4.0200000000000005,
+   4.005073657250263
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.2338368580060423,
+   0.3862823386382054
+  ],
+  "theta0:online_safe_frac_time": [
+   0.02918116225472306,
+   0.05332197554338794
+  ],
+  "theta0:online_f1": [
+   0.5571951036240386,
+   0.14328771572625915
+  ],
+  "theta0:online_auc": [
+   0.691899820482508,
+   0.10496059182147845
+  ],
+  "theta_fair:paper_f1": [
+   0.6772417703891928,
+   0.0601403784809587
+  ],
+  "theta_fair:paper_fpr": [
+   2.2,
+   0.39999999999999997
+  ],
+  "theta_fair:fair_f1": [
+   0.6645656070779158,
+   0.03496901148839384
+  ],
+  "theta_fair:fair_fpr": [
+   0.012964665703402076,
+   0.01420911338966828
+  ],
+  "theta_fair:fair_recall": [
+   0.5318840579710145,
+   0.07965742657194952
+  ],
+  "theta_fair:fair_auc": [
+   0.7587400080335501,
+   0.07473034463058657
+  ],
+  "theta_fair:online_caught_any": [
+   0.8318840579710145,
+   0.18663605834208982
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.7492753623188406,
+   0.250774896529255
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.7376811594202899,
+   0.11584234845444961
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.7785,
+   0.18576934623344074
+  ],
+  "theta_fair:online_lead_s_median": [
+   8.4155,
+   6.754626729139073
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.50392749244713,
+   0.4960754514155468
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.11441058023471476,
+   0.11846466271949059
+  ],
+  "theta_fair:online_f1": [
+   0.4716426250294294,
+   0.17740900657912576
+  ],
+  "theta_fair:online_auc": [
+   0.691899820482508,
+   0.10496059182147845
+  ],
+  "theta_online:paper_f1": [
+   0.5190103043374072,
+   0.25250938007853935
+  ],
+  "theta_online:paper_fpr": [
+   1.7,
+   0.9
+  ],
+  "theta_online:fair_f1": [
+   0.5252386354239172,
+   0.25606395759302897
+  ],
+  "theta_online:fair_fpr": [
+   0.0034721310039844125,
+   0.0039213665904236075
+  ],
+  "theta_online:fair_recall": [
+   0.39420289855072466,
+   0.19366136914191381
+  ],
+  "theta_online:fair_auc": [
+   0.7587400080335501,
+   0.07473034463058657
+  ],
+  "theta_online:online_caught_any": [
+   0.7,
+   0.16165105908199748
+  ],
+  "theta_online:online_caught_h_early": [
+   0.5913043478260869,
+   0.2009011414627647
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.49565217391304345,
+   0.25474287006051977
+  ],
+  "theta_online:online_sustained_s_median": [
+   1.2325000000000004,
+   0.6384013236201818
+  ],
+  "theta_online:online_lead_s_median": [
+   3.601,
+   4.194986769943381
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.2051359516616314,
+   0.3974330289206819
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.021378690859398107,
+   0.05340147698957039
+  ],
+  "theta_online:online_f1": [
+   0.5746372975763407,
+   0.14122911071253513
+  ],
+  "theta_online:online_auc": [
+   0.691899820482508,
+   0.10496059182147845
+  ]
+ },
+ {
+  "case": "lead_follower",
+  "method": "pt_matched",
+  "label": "Past-time grammar, length-matched data",
+  "theta0:paper_f1": [
+   0.72737367335343,
+   0.09158680113930627
+  ],
+  "theta0:paper_fpr": [
+   2.0,
+   0.0
+  ],
+  "theta0:fair_f1": [
+   0.715217651692649,
+   0.06365503734598614
+  ],
+  "theta0:fair_fpr": [
+   0.011673015456018215,
+   0.0133576255745593
+  ],
+  "theta0:fair_recall": [
+   0.5971014492753624,
+   0.12480608777745499
+  ],
+  "theta0:fair_auc": [
+   0.8118682066208889,
+   0.09409104947736502
+  ],
+  "theta0:online_caught_any": [
+   0.8971014492753623,
+   0.04869651483017809
+  ],
+  "theta0:online_caught_h_early": [
+   0.6724637681159421,
+   0.17823141031470385
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.8144927536231885,
+   0.04240214156037043
+  ],
+  "theta0:online_sustained_s_median": [
+   1.9,
+   0.05305657357952921
+  ],
+  "theta0:online_lead_s_median": [
+   3.6774999999999998,
+   3.9806320164014153
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.17673716012084592,
+   0.28605422342349657
+  ],
+  "theta0:online_safe_frac_time": [
+   0.006314932851889941,
+   0.008670085616424917
+  ],
+  "theta0:online_f1": [
+   0.595395828333942,
+   0.10543471246367032
+  ],
+  "theta0:online_auc": [
+   0.7988988134331625,
+   0.05532776692353722
+  ],
+  "theta_fair:paper_f1": [
+   0.7327870941074115,
+   0.08112328134272088
+  ],
+  "theta_fair:paper_fpr": [
+   2.1,
+   0.3
+  ],
+  "theta_fair:fair_f1": [
+   0.7186578263129839,
+   0.057298209760059456
+  ],
+  "theta_fair:fair_fpr": [
+   0.012920880949253472,
+   0.011357354209164812
+  ],
+  "theta_fair:fair_recall": [
+   0.6028985507246376,
+   0.11003045157160758
+  ],
+  "theta_fair:fair_auc": [
+   0.8118682066208889,
+   0.09409104947736502
+  ],
+  "theta_fair:online_caught_any": [
+   0.9043478260869564,
+   0.06052351599368436
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.682608695652174,
+   0.1573582050764876
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.8231884057971015,
+   0.05453590644123704
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.909,
+   0.05276362383309163
+  ],
+  "theta_fair:online_lead_s_median": [
+   3.6394999999999995,
+   4.001703043705267
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.1918429003021148,
+   0.2786220915421271
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.007124642792509965,
+   0.009603357298188148
+  ],
+  "theta_fair:online_f1": [
+   0.5806534637794648,
+   0.1043849383464066
+  ],
+  "theta_fair:online_auc": [
+   0.7988988134331625,
+   0.05532776692353722
+  ],
+  "theta_online:paper_f1": [
+   0.6518953064182144,
+   0.016517017854510065
+  ],
+  "theta_online:paper_fpr": [
+   1.9,
+   0.3
+  ],
+  "theta_online:fair_f1": [
+   0.6578816055332091,
+   0.015891911797385427
+  ],
+  "theta_online:fair_fpr": [
+   0.0028416305442444945,
+   0.0004770127423359782
+  ],
+  "theta_online:fair_recall": [
+   0.4971014492753624,
+   0.018389242812245684
+  ],
+  "theta_online:fair_auc": [
+   0.8118682066208889,
+   0.09409104947736502
+  ],
+  "theta_online:online_caught_any": [
+   0.7710144927536231,
+   0.08519964322724097
+  ],
+  "theta_online:online_caught_h_early": [
+   0.5028985507246377,
+   0.0234137600310196
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.7246376811594202,
+   0.07361405854608866
+  ],
+  "theta_online:online_sustained_s_median": [
+   1.7875,
+   0.2205362781947678
+  ],
+  "theta_online:online_lead_s_median": [
+   1.8885,
+   0.33176836799188675
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.008761329305135953,
+   0.00250955403713537
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.0015796784059411886,
+   0.00022388457504368762
+  ],
+  "theta_online:online_f1": [
+   0.6507210634527886,
+   0.01908853298010164
+  ],
+  "theta_online:online_auc": [
+   0.7988988134331625,
+   0.05532776692353722
+  ]
+ },
+ {
+  "case": "lead_follower",
+  "method": "pt_online",
+  "label": "Ours: past-time + online-aware training",
+  "theta0:paper_f1": [
+   0.7402145062533363,
+   0.10086031063061993
+  ],
+  "theta0:paper_fpr": [
+   2.7,
+   2.451530134426253
+  ],
+  "theta0:fair_f1": [
+   0.698535325931371,
+   0.04896223118190898
+  ],
+  "theta0:fair_fpr": [
+   0.029094969131748326,
+   0.027237054090660746
+  ],
+  "theta0:fair_recall": [
+   0.6202898550724638,
+   0.13342781781430613
+  ],
+  "theta0:fair_auc": [
+   0.825842142635499,
+   0.06629563351726968
+  ],
+  "theta0:online_caught_any": [
+   0.9231884057971014,
+   0.04398258233476381
+  ],
+  "theta0:online_caught_h_early": [
+   0.6942028985507247,
+   0.13755906103962062
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.8681159420289853,
+   0.04693952098754099
+  ],
+  "theta0:online_sustained_s_median": [
+   1.9860000000000002,
+   0.15820556248122256
+  ],
+  "theta0:online_lead_s_median": [
+   2.747,
+   0.284791151547937
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.21238670694864048,
+   0.15480575974151892
+  ],
+  "theta0:online_safe_frac_time": [
+   0.008243154950184597,
+   0.006298240226779088
+  ],
+  "theta0:online_f1": [
+   0.5317541227939145,
+   0.07752407142679255
+  ],
+  "theta0:online_auc": [
+   0.793060116467446,
+   0.05002446120895626
+  ],
+  "theta_fair:paper_f1": [
+   0.6985925557743684,
+   0.07887918948187211
+  ],
+  "theta_fair:paper_fpr": [
+   1.9,
+   0.3
+  ],
+  "theta_fair:fair_f1": [
+   0.687491561668488,
+   0.05413206700538549
+  ],
+  "theta_fair:fair_fpr": [
+   0.010959323963395945,
+   0.01210435923101895
+  ],
+  "theta_fair:fair_recall": [
+   0.5579710144927537,
+   0.10495995975941974
+  ],
+  "theta_fair:fair_auc": [
+   0.825842142635499,
+   0.06629563351726968
+  ],
+  "theta_fair:online_caught_any": [
+   0.8608695652173912,
+   0.05545254049191011
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.5927536231884059,
+   0.11215743428374406
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.8130434782608698,
+   0.047384877461657454
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.9285,
+   0.06453874805107389
+  ],
+  "theta_fair:online_lead_s_median": [
+   2.2875000000000005,
+   0.35236522246101415
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.07492447129909366,
+   0.0726936182629644
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.003043543465042272,
+   0.0022883122007586677
+  ],
+  "theta_fair:online_f1": [
+   0.614371022024101,
+   0.049929046380806086
+  ],
+  "theta_fair:online_auc": [
+   0.793060116467446,
+   0.05002446120895626
+  ],
+  "theta_online:paper_f1": [
+   0.6482417582417583,
+   0.0018681318681318614
+  ],
+  "theta_online:paper_fpr": [
+   1.9,
+   0.3
+  ],
+  "theta_online:fair_f1": [
+   0.6539828667481407,
+   8.404377853697799e-05
+  ],
+  "theta_online:fair_fpr": [
+   0.002955470905030869,
+   4.036754874247065e-05
+  ],
+  "theta_online:fair_recall": [
+   0.4927536231884059,
+   5.551115123125783e-17
+  ],
+  "theta_online:fair_auc": [
+   0.825842142635499,
+   0.06629563351726968
+  ],
+  "theta_online:online_caught_any": [
+   0.7753623188405796,
+   0.05584883729854405
+  ],
+  "theta_online:online_caught_h_early": [
+   0.4971014492753624,
+   0.009279890199178032
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.744927536231884,
+   0.05545254049191012
+  ],
+  "theta_online:online_sustained_s_median": [
+   1.8530000000000002,
+   0.08854942122905154
+  ],
+  "theta_online:online_lead_s_median": [
+   1.964,
+   0.20793989516203962
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.008459214501510576,
+   0.002960108450493267
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.001528500041413933,
+   8.580843928931421e-05
+  ],
+  "theta_online:online_f1": [
+   0.6465558550464212,
+   0.00866061124838505
+  ],
+  "theta_online:online_auc": [
+   0.793060116467446,
+   0.05002446120895626
+  ]
+ },
+ {
+  "case": "lead_follower",
+  "method": "gb",
+  "label": "Black-box reference (boosted trees)",
+  "theta0:paper_f1": [
+   0.8965113041000433,
+   0.018177705646627906
+  ],
+  "theta0:paper_fpr": [
+   2.3333333333333335,
+   0.4714045207910317
+  ],
+  "theta0:fair_f1": [
+   0.8747534711984177,
+   0.01908718908331795
+  ],
+  "theta0:fair_fpr": [
+   0.016784155756965426,
+   0.002987932990707518
+  ],
+  "theta0:fair_recall": [
+   0.8405797101449276,
+   0.03549985134468376
+  ],
+  "theta0:fair_auc": [
+   0.9824569085044583,
+   0.001324237001950735
+  ],
+  "theta0:online_caught_any": [
+   0.9710144927536232,
+   0.0
+  ],
+  "theta0:online_caught_h_early": [
+   0.927536231884058,
+   0.011833283781561253
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.9033816425120773,
+   0.01807563954963256
+  ],
+  "theta0:online_sustained_s_median": [
+   2.715,
+   0.12089940722214752
+  ],
+  "theta0:online_lead_s_median": [
+   2.7866666666666666,
+   0.10402991022884822
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.20443101711983888,
+   0.01732593205849472
+  ],
+  "theta0:online_safe_frac_time": [
+   0.0052011079166294156,
+   0.00028056017882379736
+  ],
+  "theta0:online_f1": [
+   0.6383230709855696,
+   0.015850555219297797
+  ],
+  "theta0:online_auc": [
+   0.942109257556519,
+   0.009097546396431157
+  ],
+  "theta_fair:paper_f1": [
+   0.842271148651236,
+   0.011817784240866198
+  ],
+  "theta_fair:paper_fpr": [
+   2.0,
+   0.0
+  ],
+  "theta_fair:fair_f1": [
+   0.8339312802572216,
+   0.008808488243592021
+  ],
+  "theta_fair:fair_fpr": [
+   0.009749405257089483,
+   0.0015518729075727005
+  ],
+  "theta_fair:fair_recall": [
+   0.7487922705314011,
+   0.01807563954963256
+  ],
+  "theta_fair:fair_auc": [
+   0.9824569085044583,
+   0.001324237001950735
+  ],
+  "theta_fair:online_caught_any": [
+   0.9613526570048309,
+   0.006831949576681597
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.8502415458937199,
+   0.01807563954963256
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.8743961352657005,
+   0.006831949576681649
+  ],
+  "theta_fair:online_sustained_s_median": [
+   2.5716666666666668,
+   0.13066071415013086
+  ],
+  "theta_fair:online_lead_s_median": [
+   2.595,
+   0.06013872850889569
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.10271903323262839,
+   0.029082636612676037
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.00312070340435254,
+   0.00038970352455130303
+  ],
+  "theta_fair:online_f1": [
+   0.7285799168152108,
+   0.053678628208402336
+  ],
+  "theta_fair:online_auc": [
+   0.942109257556519,
+   0.009097546396431157
+  ],
+  "theta_online:paper_f1": [
+   0.7231000113263111,
+   0.019631024505034293
+  ],
+  "theta_online:paper_fpr": [
+   1.0,
+   0.0
+  ],
+  "theta_online:fair_f1": [
+   0.7211941978272277,
+   0.01960890935212849
+  ],
+  "theta_online:fair_fpr": [
+   0.0038968431192258853,
+   0.0
+  ],
+  "theta_online:fair_recall": [
+   0.5748792270531401,
+   0.024632944510110093
+  ],
+  "theta_online:fair_auc": [
+   0.9824569085044583,
+   0.001324237001950735
+  ],
+  "theta_online:online_caught_any": [
+   0.8888888888888888,
+   0.018075639549632545
+  ],
+  "theta_online:online_caught_h_early": [
+   0.6328502415458938,
+   0.04782364703677131
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.7681159420289855,
+   0.023666567563122506
+  ],
+  "theta_online:online_sustained_s_median": [
+   2.39,
+   0.11045361017187261
+  ],
+  "theta_online:online_lead_s_median": [
+   2.4166666666666665,
+   0.0492160768674447
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.015105740181268883,
+   0.0
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.0014763317496073389,
+   9.30387171948287e-05
+  ],
+  "theta_online:online_f1": [
+   0.7412274556364289,
+   0.03502859693648611
+  ],
+  "theta_online:online_auc": [
+   0.942109257556519,
+   0.009097546396431157
+  ]
+ },
+ {
+  "case": "lead_follower",
+  "method": "pt_online_ma5_ma5",
+  "label": "Ours + 5-step moving average",
+  "theta0:paper_f1": [
+   0.7254635702179322,
+   0.13518553494775604
+  ],
+  "theta0:paper_fpr": [
+   9.2,
+   10.351811435686027
+  ],
+  "theta0:fair_f1": [
+   0.6940078364427642,
+   0.06393648564803621
+  ],
+  "theta0:fair_fpr": [
+   0.041972065326853186,
+   0.030867725011103502
+  ],
+  "theta0:fair_recall": [
+   0.6463768115942029,
+   0.1379783215699931
+  ],
+  "theta0:fair_auc": [
+   0.8067825122422804,
+   0.07340034036176152
+  ],
+  "theta0:online_caught_any": [
+   0.9246376811594204,
+   0.04433930011819813
+  ],
+  "theta0:online_caught_h_early": [
+   0.6985507246376812,
+   0.1266437813040781
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.8782608695652174,
+   0.051931805412083816
+  ],
+  "theta0:online_sustained_s_median": [
+   1.905,
+   0.06996427659884728
+  ],
+  "theta0:online_lead_s_median": [
+   2.879,
+   0.19224723665114146
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.25166163141993964,
+   0.11789485869711763
+  ],
+  "theta0:online_safe_frac_time": [
+   0.010791660991866663,
+   0.006959317144512085
+  ],
+  "theta0:online_f1": [
+   0.49438076901770067,
+   0.08821793958604368
+  ],
+  "theta0:online_auc": [
+   0.7676802837252069,
+   0.06849406368959102
+  ],
+  "theta_fair:paper_f1": [
+   0.7304835711267958,
+   0.08874068461662754
+  ],
+  "theta_fair:paper_fpr": [
+   1.6,
+   0.48989794855663565
+  ],
+  "theta_fair:fair_f1": [
+   0.7101559804378313,
+   0.060904614493551015
+  ],
+  "theta_fair:fair_fpr": [
+   0.014387670213231753,
+   0.01407406011317262
+  ],
+  "theta_fair:fair_recall": [
+   0.5971014492753624,
+   0.11823813364852835
+  ],
+  "theta_fair:fair_auc": [
+   0.8067825122422804,
+   0.07340034036176152
+  ],
+  "theta_fair:online_caught_any": [
+   0.8492753623188405,
+   0.09552033074367584
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.6260869565217392,
+   0.13436900853912184
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.808695652173913,
+   0.09184335952321655
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.8745,
+   0.12526871117721297
+  ],
+  "theta_fair:online_lead_s_median": [
+   2.4280000000000004,
+   0.42636955801276427
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.09244712990936557,
+   0.07609695596614711
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.0036668369800397504,
+   0.0027292841946813004
+  ],
+  "theta_fair:online_f1": [
+   0.6093351897054042,
+   0.030527646398199194
+  ],
+  "theta_fair:online_auc": [
+   0.7676802837252069,
+   0.06849406368959102
+  ],
+  "theta_online:paper_f1": [
+   0.6473825175933945,
+   0.011027443508458135
+  ],
+  "theta_online:paper_fpr": [
+   1.6,
+   0.48989794855663565
+  ],
+  "theta_online:fair_f1": [
+   0.6518818050178743,
+   0.012297513313057317
+  ],
+  "theta_online:fair_fpr": [
+   0.002657734576820351,
+   0.0004140148920706722
+  ],
+  "theta_online:fair_recall": [
+   0.48985507246376814,
+   0.014199940537873504
+  ],
+  "theta_online:fair_auc": [
+   0.8067825122422804,
+   0.07340034036176152
+  ],
+  "theta_online:online_caught_any": [
+   0.7507246376811594,
+   0.09454786336405849
+  ],
+  "theta_online:online_caught_h_early": [
+   0.49565217391304356,
+   0.005797101449275366
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.7101449275362317,
+   0.10430756066925553
+  ],
+  "theta_online:online_sustained_s_median": [
+   1.814,
+   0.1506286825275984
+  ],
+  "theta_online:online_lead_s_median": [
+   1.9564999999999997,
+   0.21930629265937623
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.006948640483383688,
+   0.001934478621580921
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.0014261300052799482,
+   0.0001840276811084741
+  ],
+  "theta_online:online_f1": [
+   0.6483368273934312,
+   0.004418481013359828
+  ],
+  "theta_online:online_auc": [
+   0.7676802837252069,
+   0.06849406368959102
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "shipped",
+  "label": "Paper's shipped monitors",
+  "theta0:paper_f1": [
+   0.8340607381123565,
+   0.2739294135057163
+  ],
+  "theta0:paper_fpr": [
+   27.5,
+   63.51102266536101
+  ],
+  "theta0:fair_f1": [
+   0.10898904017061162,
+   0.0006369945472784215
+  ],
+  "theta0:fair_fpr": [
+   0.9605812478376198,
+   0.0224141009266821
+  ],
+  "theta0:fair_recall": [
+   0.9652173913043478,
+   0.026086956521739136
+  ],
+  "theta0:fair_auc": [
+   0.4611197745608792,
+   0.07300298461811534
+  ],
+  "theta0:online_caught_any": [
+   1.0,
+   0.0
+  ],
+  "theta0:online_caught_h_early": [
+   0.9826086956521738,
+   0.02129991080681023
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.14782608695652175,
+   0.29692819267763254
+  ],
+  "theta0:online_sustained_s_median": [
+   0.2672,
+   0.36528038545752767
+  ],
+  "theta0:online_lead_s_median": [
+   4.3424,
+   1.4400746647309648
+  ],
+  "theta0:online_safe_any_alarm": [
+   1.0,
+   0.0
+  ],
+  "theta0:online_safe_frac_time": [
+   0.2569338400012663,
+   0.1252559881576245
+  ],
+  "theta0:online_f1": [
+   0.10695438808779538,
+   0.0021955472580490816
+  ],
+  "theta0:online_auc": [
+   0.4608926306077731,
+   0.05682016135224995
+  ],
+  "theta_fair:paper_f1": [
+   0.8694115719761077,
+   0.2098029549850478
+  ],
+  "theta_fair:paper_fpr": [
+   13.1,
+   37.97749333486875
+  ],
+  "theta_fair:fair_f1": [
+   0.11686378720157622,
+   0.01304293022062071
+  ],
+  "theta_fair:fair_fpr": [
+   0.8502018221658402,
+   0.16289447127624793
+  ],
+  "theta_fair:fair_recall": [
+   0.9086956521739131,
+   0.08792934093981168
+  ],
+  "theta_fair:fair_auc": [
+   0.4611197745608792,
+   0.07300298461811534
+  ],
+  "theta_fair:online_caught_any": [
+   0.9956521739130434,
+   0.013043478260869556
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.9826086956521738,
+   0.02884021556830783
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.13478260869565217,
+   0.3021348113581163
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.1328,
+   2.922222058639624
+  ],
+  "theta_fair:online_lead_s_median": [
+   6.544,
+   3.0123967866136097
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.9965517241379309,
+   0.007122398717293147
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.3713019378584578,
+   0.2643817640451752
+  ],
+  "theta_fair:online_f1": [
+   0.10727364489626592,
+   0.0025509901497971013
+  ],
+  "theta_fair:online_auc": [
+   0.4608926306077731,
+   0.05682016135224995
+  ],
+  "theta_online:paper_f1": [
+   0.23968874363527445,
+   0.25695863763011495
+  ],
+  "theta_online:paper_fpr": [
+   211.3,
+   162.05989633465768
+  ],
+  "theta_online:fair_f1": [
+   0.09124920419891144,
+   0.03536632622760188
+  ],
+  "theta_online:fair_fpr": [
+   0.8849613654711106,
+   0.21690573575150965
+  ],
+  "theta_online:fair_recall": [
+   0.8130434782608695,
+   0.3632712120922489
+  ],
+  "theta_online:fair_auc": [
+   0.4611197745608792,
+   0.07300298461811534
+  ],
+  "theta_online:online_caught_any": [
+   1.0,
+   0.0
+  ],
+  "theta_online:online_caught_h_early": [
+   0.9869565217391305,
+   0.0199242421519819
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.6869565217391305,
+   0.45133701816907756
+  ],
+  "theta_online:online_sustained_s_median": [
+   5.1648,
+   4.674195648451185
+  ],
+  "theta_online:online_lead_s_median": [
+   7.939199999999998,
+   2.92804196691236
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.9883289124668435,
+   0.023611897171637017
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.7018786142342506,
+   0.4164888214213953
+  ],
+  "theta_online:online_f1": [
+   0.10855070929605386,
+   0.0015566606537323897
+  ],
+  "theta_online:online_auc": [
+   0.4608926306077731,
+   0.05682016135224995
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "paper_matched",
+  "label": "Paper grammar, length-matched data",
+  "theta0:paper_f1": [
+   0.18991992557017334,
+   0.17228435010776508
+  ],
+  "theta0:paper_fpr": [
+   239.7,
+   119.68128508668346
+  ],
+  "theta0:fair_f1": [
+   0.26391132886826546,
+   0.04099021925067315
+  ],
+  "theta0:fair_fpr": [
+   0.2610540883404452,
+   0.08174872220538537
+  ],
+  "theta0:fair_recall": [
+   0.773913043478261,
+   0.11304347826086955
+  ],
+  "theta0:fair_auc": [
+   0.8090210747469044,
+   0.039872071595072126
+  ],
+  "theta0:online_caught_any": [
+   0.9434782608695652,
+   0.12305192780943394
+  ],
+  "theta0:online_caught_h_early": [
+   0.8739130434782607,
+   0.15488272287440763
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.6434782608695653,
+   0.40310702561736556
+  ],
+  "theta0:online_sustained_s_median": [
+   3.6576,
+   3.3190433320461485
+  ],
+  "theta0:online_lead_s_median": [
+   5.420800000000001,
+   2.9082771807377643
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.8657824933687003,
+   0.2604234251691671
+  ],
+  "theta0:online_safe_frac_time": [
+   0.38464326945035465,
+   0.2830441769165447
+  ],
+  "theta0:online_f1": [
+   0.11772493765486072,
+   0.03462734445878008
+  ],
+  "theta0:online_auc": [
+   0.3362414946372967,
+   0.240625248704525
+  ],
+  "theta_fair:paper_f1": [
+   0.15401507615994528,
+   0.12805605249200805
+  ],
+  "theta_fair:paper_fpr": [
+   216.9,
+   106.99387832955678
+  ],
+  "theta_fair:fair_f1": [
+   0.3221005473411535,
+   0.06922043786867087
+  ],
+  "theta_fair:fair_fpr": [
+   0.14135624495444585,
+   0.08380831178311335
+  ],
+  "theta_fair:fair_recall": [
+   0.5869565217391305,
+   0.13645525936065406
+  ],
+  "theta_fair:fair_auc": [
+   0.8090210747469044,
+   0.039872071595072126
+  ],
+  "theta_fair:online_caught_any": [
+   0.9260869565217391,
+   0.15067585609707354
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.8130434782608695,
+   0.22512336462608032
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.6434782608695653,
+   0.40310702561736556
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.9136000000000002,
+   1.136657837697871
+  ],
+  "theta_fair:online_lead_s_median": [
+   5.3776,
+   2.938659939496232
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.8421750663129973,
+   0.2976695832639612
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.3561681863886669,
+   0.2690684954551623
+  ],
+  "theta_fair:online_f1": [
+   0.11789766195826186,
+   0.04836379899028372
+  ],
+  "theta_fair:online_auc": [
+   0.3362414946372967,
+   0.240625248704525
+  ],
+  "theta_online:paper_f1": [
+   0.1592830008998998,
+   0.12342575930604041
+  ],
+  "theta_online:paper_fpr": [
+   309.7,
+   130.25901120459957
+  ],
+  "theta_online:fair_f1": [
+   0.15524985811993147,
+   0.09394693067032618
+  ],
+  "theta_online:fair_fpr": [
+   0.8024103332948911,
+   0.3534564010082346
+  ],
+  "theta_online:fair_recall": [
+   0.8869565217391304,
+   0.19943208593356027
+  ],
+  "theta_online:fair_auc": [
+   0.8090210747469044,
+   0.039872071595072126
+  ],
+  "theta_online:online_caught_any": [
+   0.9391304347826086,
+   0.13499282344573935
+  ],
+  "theta_online:online_caught_h_early": [
+   0.9086956521739131,
+   0.20248923516860903
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.826086956521739,
+   0.35268347462040434
+  ],
+  "theta_online:online_sustained_s_median": [
+   5.505599999999999,
+   3.6967164673531565
+  ],
+  "theta_online:online_lead_s_median": [
+   8.5504,
+   2.6118273756127146
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.8610079575596817,
+   0.2949053438271088
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.7439636322325944,
+   0.3663437287959306
+  ],
+  "theta_online:online_f1": [
+   0.1266801756163458,
+   0.04363109736529205
+  ],
+  "theta_online:online_auc": [
+   0.3362414946372967,
+   0.240625248704525
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "pt_matched",
+  "label": "Past-time grammar, length-matched data",
+  "theta0:paper_f1": [
+   0.13120646225386534,
+   0.05318304386224254
+  ],
+  "theta0:paper_fpr": [
+   282.8,
+   94.98505145547904
+  ],
+  "theta0:fair_f1": [
+   0.2943107510065972,
+   0.028675369243751792
+  ],
+  "theta0:fair_fpr": [
+   0.2300196055818245,
+   0.029981957830419095
+  ],
+  "theta0:fair_recall": [
+   0.8217391304347826,
+   0.09999999999999998
+  ],
+  "theta0:fair_auc": [
+   0.8624766212211593,
+   0.023356003023517632
+  ],
+  "theta0:online_caught_any": [
+   1.0,
+   0.0
+  ],
+  "theta0:online_caught_h_early": [
+   0.8826086956521738,
+   0.09130434782608696
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.5999999999999999,
+   0.37441826333236494
+  ],
+  "theta0:online_sustained_s_median": [
+   2.0944000000000003,
+   2.195611040234586
+  ],
+  "theta0:online_lead_s_median": [
+   5.248,
+   1.6101438445058254
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.9477453580901856,
+   0.10970695298096873
+  ],
+  "theta0:online_safe_frac_time": [
+   0.20605225381610004,
+   0.06108965971679924
+  ],
+  "theta0:online_f1": [
+   0.10277220500209316,
+   0.017084903722357138
+  ],
+  "theta0:online_auc": [
+   0.0920424403183024,
+   0.15501474333033044
+  ],
+  "theta_fair:paper_f1": [
+   0.11130662220851499,
+   0.048242834099462964
+  ],
+  "theta_fair:paper_fpr": [
+   264.3,
+   108.69135200189572
+  ],
+  "theta_fair:fair_f1": [
+   0.3932059486731271,
+   0.06891240768648038
+  ],
+  "theta_fair:fair_fpr": [
+   0.09953869219236536,
+   0.037770499354433454
+  ],
+  "theta_fair:fair_recall": [
+   0.6260869565217392,
+   0.08952721861727825
+  ],
+  "theta_fair:fair_auc": [
+   0.8624766212211593,
+   0.023356003023517632
+  ],
+  "theta_fair:online_caught_any": [
+   0.9956521739130435,
+   0.013043478260869556
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.7347826086956522,
+   0.09005354424873036
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.44782608695652176,
+   0.3913285016699929
+  ],
+  "theta_fair:online_sustained_s_median": [
+   1.6416,
+   1.1050244522181398
+  ],
+  "theta_fair:online_lead_s_median": [
+   3.7632000000000003,
+   0.3139263607918264
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.9148541114058355,
+   0.14472869020702425
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.1478909686511654,
+   0.057412386882377354
+  ],
+  "theta_fair:online_f1": [
+   0.09002718838900522,
+   0.0194647653748229
+  ],
+  "theta_fair:online_auc": [
+   0.0920424403183024,
+   0.15501474333033044
+  ],
+  "theta_online:paper_f1": [
+   0.1273042131175208,
+   0.03752334338920922
+  ],
+  "theta_online:paper_fpr": [
+   331.0,
+   91.9206179265566
+  ],
+  "theta_online:fair_f1": [
+   0.15049452635084948,
+   0.08498217296732301
+  ],
+  "theta_online:fair_fpr": [
+   0.8419790104947525,
+   0.31633622792156696
+  ],
+  "theta_online:fair_recall": [
+   0.9652173913043477,
+   0.06956521739130435
+  ],
+  "theta_online:fair_auc": [
+   0.8624766212211593,
+   0.023356003023517632
+  ],
+  "theta_online:online_caught_any": [
+   1.0,
+   0.0
+  ],
+  "theta_online:online_caught_h_early": [
+   0.982608695652174,
+   0.03984848430396383
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.9521739130434783,
+   0.11739130434782608
+  ],
+  "theta_online:online_sustained_s_median": [
+   7.174400000000001,
+   2.784912034517428
+  ],
+  "theta_online:online_lead_s_median": [
+   7.619200000000001,
+   2.037847334811909
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.953315649867374,
+   0.11190490714852164
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.7167832966774063,
+   0.29278327180528396
+  ],
+  "theta_online:online_f1": [
+   0.11268231395009039,
+   0.010178998638432888
+  ],
+  "theta_online:online_auc": [
+   0.0920424403183024,
+   0.15501474333033044
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "pt_online",
+  "label": "Ours: past-time + online-aware training",
+  "theta0:paper_f1": [
+   0.5881542751166066,
+   0.2937310247041781
+  ],
+  "theta0:paper_fpr": [
+   61.8,
+   76.72913397139315
+  ],
+  "theta0:fair_f1": [
+   0.2737870570174693,
+   0.03418391769672694
+  ],
+  "theta0:fair_fpr": [
+   0.3000345980855726,
+   0.06436682655742736
+  ],
+  "theta0:fair_recall": [
+   0.9173913043478261,
+   0.04101730926981134
+  ],
+  "theta0:fair_auc": [
+   0.8748256306629265,
+   0.025634286163879878
+  ],
+  "theta0:online_caught_any": [
+   0.9608695652173914,
+   0.030434782608695664
+  ],
+  "theta0:online_caught_h_early": [
+   0.9391304347826088,
+   0.021299910806810284
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.23478260869565215,
+   0.3685151321811668
+  ],
+  "theta0:online_sustained_s_median": [
+   1.144,
+   2.115188502238039
+  ],
+  "theta0:online_lead_s_median": [
+   7.2256,
+   0.8203554351621012
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.5156498673740053,
+   0.15213167059615207
+  ],
+  "theta0:online_safe_frac_time": [
+   0.17708722624986084,
+   0.04312842443171529
+  ],
+  "theta0:online_f1": [
+   0.19021942299700195,
+   0.04009139032219998
+  ],
+  "theta0:online_auc": [
+   0.7946949602122017,
+   0.10008378010677403
+  ],
+  "theta_fair:paper_f1": [
+   0.5949703141482525,
+   0.23293179097813554
+  ],
+  "theta_fair:paper_fpr": [
+   19.7,
+   37.74135662638533
+  ],
+  "theta_fair:fair_f1": [
+   0.4064833593561765,
+   0.0987294537119941
+  ],
+  "theta_fair:fair_fpr": [
+   0.07991004497751125,
+   0.034316636727458404
+  ],
+  "theta_fair:fair_recall": [
+   0.5782608695652174,
+   0.13478260869565217
+  ],
+  "theta_fair:fair_auc": [
+   0.8748256306629265,
+   0.025634286163879878
+  ],
+  "theta_fair:online_caught_any": [
+   0.8956521739130434,
+   0.09161438045958904
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.8130434782608695,
+   0.06749641172286967
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.1,
+   0.27225169051223075
+  ],
+  "theta_fair:online_sustained_s_median": [
+   0.0832,
+   0.2194742809533728
+  ],
+  "theta_fair:online_lead_s_median": [
+   6.7376000000000005,
+   0.9819477786522052
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.2793103448275862,
+   0.15288297229186776
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.054977788948693165,
+   0.01745477389910275
+  ],
+  "theta_fair:online_f1": [
+   0.2895082229826235,
+   0.09715141761681301
+  ],
+  "theta_fair:online_auc": [
+   0.7946949602122017,
+   0.10008378010677403
+  ],
+  "theta_online:paper_f1": [
+   0.4282900974387682,
+   0.2837757425333722
+  ],
+  "theta_online:paper_fpr": [
+   22.7,
+   45.98706339830801
+  ],
+  "theta_online:fair_f1": [
+   0.331295315629479,
+   0.16703207403167752
+  ],
+  "theta_online:fair_fpr": [
+   0.06169991927113368,
+   0.06146225447361453
+  ],
+  "theta_online:fair_recall": [
+   0.43478260869565216,
+   0.2644679360999226
+  ],
+  "theta_online:fair_auc": [
+   0.8748256306629265,
+   0.025634286163879878
+  ],
+  "theta_online:online_caught_any": [
+   0.7695652173913043,
+   0.17396738281515264
+  ],
+  "theta_online:online_caught_h_early": [
+   0.7000000000000001,
+   0.10904292351290826
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.13043478260869565,
+   0.2857682908722606
+  ],
+  "theta_online:online_sustained_s_median": [
+   0.1024,
+   0.227987368071128
+  ],
+  "theta_online:online_lead_s_median": [
+   6.364800000000001,
+   1.0251693323544167
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.23156498673740056,
+   0.18746786387894715
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.03953835334803152,
+   0.030829778151978213
+  ],
+  "theta_online:online_f1": [
+   0.3089811711412672,
+   0.09672362027333359
+  ],
+  "theta_online:online_auc": [
+   0.7946949602122017,
+   0.10008378010677403
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "gb",
+  "label": "Black-box reference (boosted trees)",
+  "theta0:paper_f1": [
+   0.6470588235294118,
+   0.0
+  ],
+  "theta0:paper_fpr": [
+   0.0,
+   0.0
+  ],
+  "theta0:fair_f1": [
+   0.5455951417939743,
+   0.008802376722141696
+  ],
+  "theta0:fair_fpr": [
+   0.016799292661361626,
+   0.0017088464053275558
+  ],
+  "theta0:fair_recall": [
+   0.47826086956521746,
+   5.551115123125783e-17
+  ],
+  "theta0:fair_auc": [
+   0.9625036979837823,
+   0.013034611245275827
+  ],
+  "theta0:online_caught_any": [
+   0.927536231884058,
+   0.04099169746008974
+  ],
+  "theta0:online_caught_h_early": [
+   0.927536231884058,
+   0.04099169746008974
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.0,
+   0.0
+  ],
+  "theta0:online_sustained_s_median": [
+   0.0,
+   0.0
+  ],
+  "theta0:online_lead_s_median": [
+   6.48,
+   0.013063945294843629
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.367816091954023,
+   0.012315108998394456
+  ],
+  "theta0:online_safe_frac_time": [
+   0.013545842004101657,
+   0.00045772356587081586
+  ],
+  "theta0:online_f1": [
+   0.2331086298972115,
+   0.00652812141639155
+  ],
+  "theta0:online_auc": [
+   0.8700649675162418,
+   0.006389524839230778
+  ],
+  "theta_fair:paper_f1": [
+   0.843501186949854,
+   0.08836374492801866
+  ],
+  "theta_fair:paper_fpr": [
+   0.0,
+   0.0
+  ],
+  "theta_fair:fair_f1": [
+   0.5858253592507259,
+   0.0507363833486175
+  ],
+  "theta_fair:fair_fpr": [
+   0.04663053088840196,
+   0.00624211381296684
+  ],
+  "theta_fair:fair_recall": [
+   0.7391304347826088,
+   0.12799653429460647
+  ],
+  "theta_fair:fair_auc": [
+   0.9625036979837823,
+   0.013034611245275827
+  ],
+  "theta_fair:online_caught_any": [
+   0.9855072463768115,
+   0.02049584873004484
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.9855072463768115,
+   0.02049584873004484
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.0,
+   0.0
+  ],
+  "theta_fair:online_sustained_s_median": [
+   0.0,
+   0.0
+  ],
+  "theta_fair:online_lead_s_median": [
+   6.517333333333333,
+   0.030169889330626053
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.4721485411140584,
+   0.021980199636880714
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.028042741860892947,
+   0.004340723551278436
+  ],
+  "theta_fair:online_f1": [
+   0.20283729517467766,
+   0.004162153487349414
+  ],
+  "theta_fair:online_auc": [
+   0.8700649675162418,
+   0.006389524839230778
+  ],
+  "theta_online:paper_f1": [
+   0.13793103448275862,
+   0.19506393963766827
+  ],
+  "theta_online:paper_fpr": [
+   0.0,
+   0.0
+  ],
+  "theta_online:fair_f1": [
+   0.13105413105413105,
+   0.18533852954177313
+  ],
+  "theta_online:fair_fpr": [
+   0.0016530196440241419,
+   0.0017269117322274404
+  ],
+  "theta_online:fair_recall": [
+   0.08695652173913043,
+   0.12297509238026913
+  ],
+  "theta_online:fair_auc": [
+   0.9625036979837823,
+   0.013034611245275827
+  ],
+  "theta_online:online_caught_any": [
+   0.5217391304347826,
+   0.2484989594127862
+  ],
+  "theta_online:online_caught_h_early": [
+   0.5217391304347826,
+   0.2484989594127862
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.0,
+   0.0
+  ],
+  "theta_online:online_sustained_s_median": [
+   0.0,
+   0.0
+  ],
+  "theta_online:online_lead_s_median": [
+   6.4319999999999995,
+   0.026127890589687258
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.1352785145888594,
+   0.0931282572410934
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.0024626343551341977,
+   0.0025572533476462904
+  ],
+  "theta_online:online_f1": [
+   0.27518113221989643,
+   0.04162895101350531
+  ],
+  "theta_online:online_auc": [
+   0.8700649675162418,
+   0.006389524839230778
+  ]
+ },
+ {
+  "case": "traffic_cones",
+  "method": "pt_online_ma5_ma5",
+  "label": "Ours + 5-step moving average",
+  "theta0:paper_f1": [
+   0.7556037096486535,
+   0.2433724610302934
+  ],
+  "theta0:paper_fpr": [
+   20.2,
+   26.50207539042933
+  ],
+  "theta0:fair_f1": [
+   0.24673674795809894,
+   0.019678500171813357
+  ],
+  "theta0:fair_fpr": [
+   0.34046822742474914,
+   0.04740408548298861
+  ],
+  "theta0:fair_recall": [
+   0.917391304347826,
+   0.013043478260869589
+  ],
+  "theta0:fair_auc": [
+   0.892025893407809,
+   0.01231443588721722
+  ],
+  "theta0:online_caught_any": [
+   0.9391304347826088,
+   0.021299910806810284
+  ],
+  "theta0:online_caught_h_early": [
+   0.9304347826086955,
+   0.021299910806810284
+  ],
+  "theta0:online_alarm_on_at_crash": [
+   0.07391304347826087,
+   0.1275773978358366
+  ],
+  "theta0:online_sustained_s_median": [
+   0.096,
+   0.1593587148542558
+  ],
+  "theta0:online_lead_s_median": [
+   7.035200000000001,
+   0.5916993831330233
+  ],
+  "theta0:online_safe_any_alarm": [
+   0.4413793103448276,
+   0.0760972777805458
+  ],
+  "theta0:online_safe_frac_time": [
+   0.16867556857378044,
+   0.022180285431329032
+  ],
+  "theta0:online_f1": [
+   0.20642330900567368,
+   0.024911222005366874
+  ],
+  "theta0:online_auc": [
+   0.8646638219351862,
+   0.017393984651672804
+  ],
+  "theta_fair:paper_f1": [
+   0.7146921182626595,
+   0.09476579207734631
+  ],
+  "theta_fair:paper_fpr": [
+   0.4,
+   0.9165151389911681
+  ],
+  "theta_fair:fair_f1": [
+   0.4483615480203292,
+   0.05438104688506044
+  ],
+  "theta_fair:fair_fpr": [
+   0.05975089378387729,
+   0.018863587127511548
+  ],
+  "theta_fair:fair_recall": [
+   0.5739130434782609,
+   0.11304347826086956
+  ],
+  "theta_fair:fair_auc": [
+   0.892025893407809,
+   0.01231443588721722
+  ],
+  "theta_fair:online_caught_any": [
+   0.8391304347826086,
+   0.05162757429146919
+  ],
+  "theta_fair:online_caught_h_early": [
+   0.8130434782608695,
+   0.07288284614887047
+  ],
+  "theta_fair:online_alarm_on_at_crash": [
+   0.0,
+   0.0
+  ],
+  "theta_fair:online_sustained_s_median": [
+   0.0,
+   0.0
+  ],
+  "theta_fair:online_lead_s_median": [
+   6.7456000000000005,
+   0.6521722471862783
+  ],
+  "theta_fair:online_safe_any_alarm": [
+   0.14376657824933686,
+   0.03140296782376391
+  ],
+  "theta_fair:online_safe_frac_time": [
+   0.03982605832908616,
+   0.008444092829239563
+  ],
+  "theta_fair:online_f1": [
+   0.3932017080256313,
+   0.033125587046015544
+  ],
+  "theta_fair:online_auc": [
+   0.8646638219351862,
+   0.017393984651672804
+  ],
+  "theta_online:paper_f1": [
+   0.5866389846486195,
+   0.0994823324275906
+  ],
+  "theta_online:paper_fpr": [
+   0.2,
+   0.6000000000000001
+  ],
+  "theta_online:fair_f1": [
+   0.41410682814075483,
+   0.04720506956644233
+  ],
+  "theta_online:fair_fpr": [
+   0.03847307115672933,
+   0.02161469534853849
+  ],
+  "theta_online:fair_recall": [
+   0.42608695652173917,
+   0.10065945132861065
+  ],
+  "theta_online:fair_auc": [
+   0.892025893407809,
+   0.01231443588721722
+  ],
+  "theta_online:online_caught_any": [
+   0.6260869565217393,
+   0.06507230237867725
+  ],
+  "theta_online:online_caught_h_early": [
+   0.5999999999999999,
+   0.07223151185146154
+  ],
+  "theta_online:online_alarm_on_at_crash": [
+   0.0,
+   0.0
+  ],
+  "theta_online:online_sustained_s_median": [
+   0.0,
+   0.0
+  ],
+  "theta_online:online_lead_s_median": [
+   6.720000000000001,
+   0.6370733081836031
+  ],
+  "theta_online:online_safe_any_alarm": [
+   0.1092838196286472,
+   0.028637389021253647
+  ],
+  "theta_online:online_safe_frac_time": [
+   0.028221183464135834,
+   0.008296507637862565
+  ],
+  "theta_online:online_f1": [
+   0.3557348504918808,
+   0.02288345053359573
+  ],
+  "theta_online:online_auc": [
+   0.8646638219351862,
+   0.017393984651672804
+  ]
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "seed": 731454,
+ "seconds": 53.07400608062744,
+ "formulas": [
+  {
+   "formula_index": 1,
+   "batch": [
+    0,
+    200
+   ],
+   "n_safe": 187,
+   "n_unsafe": 12,
+   "cost": 0.0,
+   "train_msc": 0.0,
+   "changes": 8,
+   "seconds": 0.9740390777587891,
+   "normalized": "( ( eventually[178.1152949374527:end_trace] ( eventually[53.0958640057398:end_trace] ( ( pi[0][23] < 0.5783164286763802 ) ) ) and ( pi[0][21] < 0.8186258591144312 ) ) or ( pi[0][28] < 0.3483951572849616 ) )",
+   "scaled": "( ( eventually[178.1152949374527:end_trace] ( eventually[53.0958640057398:end_trace] ( ( pi[0][23] < 42.795415722052134 ) ) ) and ( pi[0][21] < 3232.7335431719266 ) ) or ( pi[0][28] < -63.97257338572271 ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 2,
+   "batch": [
+    200,
+    400
+   ],
+   "n_safe": 195,
+   "n_unsafe": 5,
+   "cost": 0.010290012526430487,
+   "train_msc": 0.005,
+   "changes": 2,
+   "seconds": 0.3613407611846924,
+   "normalized": "( ( pi[0][27] < 0.17923137245668191 ) or eventually[199.96536962098162:end_trace] ( not ( ( pi[0][23] < 0.055728090000841224 ) or ( pi[0][15] < 0.19539568865349188 ) ) ) )",
+   "scaled": "( ( pi[0][27] < -560.1621541051718 ) or eventually[199.96536962098162:end_trace] ( not ( ( pi[0][23] < 3.956694390059727 ) or ( pi[0][15] < 0.017761724686287964 ) ) ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 3,
+   "batch": [
+    400,
+    600
+   ],
+   "n_safe": 191,
+   "n_unsafe": 9,
+   "cost": 0.0,
+   "train_msc": 0.0,
+   "changes": 2,
+   "seconds": 0.5726087093353271,
+   "normalized": "eventually[164.58980337503152:end_trace] ( eventually ( eventually[66.91973298354587:end_trace] ( eventually ( eventually ( eventually ( ( pi[0][21] < 0.22739719543548964 ) ) ) ) ) ) )",
+   "scaled": "eventually[164.58980337503152:end_trace] ( eventually ( eventually[66.91973298354587:end_trace] ( eventually ( eventually ( eventually ( ( pi[0][21] < 881.529718783624 ) ) ) ) ) ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 4,
+   "batch": [
+    600,
+    800
+   ],
+   "n_safe": 186,
+   "n_unsafe": 14,
+   "cost": 0.0,
+   "train_msc": 0.0,
+   "changes": 13,
+   "seconds": 1.8972740173339844,
+   "normalized": "eventually ( not ( eventually ( ( pi[0][28] < 0.055374771737019324 ) ) or ( pi[0][27] < 0.5096962377330528 ) ) )",
+   "scaled": "eventually ( not ( eventually ( ( pi[0][28] < -181.56996333777352 ) ) or ( pi[0][27] < 1362.4334845485682 ) ) )",
+   "length": 6
+  },
+  {
+   "formula_index": 5,
+   "batch": [
+    800,
+    1000
+   ],
+   "n_safe": 185,
+   "n_unsafe": 15,
+   "cost": 0.10091686336083766,
+   "train_msc": 0.015,
+   "changes": 50,
+   "seconds": 7.0364344120025635,
+   "normalized": "( always[199.9653691960273:end_trace] ( always ( eventually ( not ( pi[0][21] < 0.1694012942892429 ) ) ) ) and ( pi[0][25] < 0.6333848572622865 ) )",
+   "scaled": "( always[199.9653691960273:end_trace] ( always ( eventually ( not ( pi[0][21] < 607.20562443806 ) ) ) ) and ( pi[0][25] < 139.97805345496533 ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 6,
+   "batch": [
+    1000,
+    1200
+   ],
+   "n_safe": 189,
+   "n_unsafe": 11,
+   "cost": 0.07114442254065839,
+   "train_msc": 0.015,
+   "changes": 50,
+   "seconds": 6.077635288238525,
+   "normalized": "( eventually ( eventually ( always ( not ( pi[0][21] < 0.269401317407308 ) ) ) ) and ( pi[0][21] < 0.589154302802243 ) )",
+   "scaled": "( eventually ( eventually ( always ( not ( pi[0][21] < 1005.0557642527614 ) ) ) ) and ( pi[0][21] < 2197.958546618631 ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 7,
+   "batch": [
+    1200,
+    1400
+   ],
+   "n_safe": 191,
+   "n_unsafe": 9,
+   "cost": 0.0,
+   "train_msc": 0.0,
+   "changes": 44,
+   "seconds": 6.898038387298584,
+   "normalized": "eventually[123.81753381546547:end_trace] ( ( ( pi[0][15] < 0.6576496715107827 ) and eventually[96.3525723486628:end_trace] ( ( pi[0][25] < 0.25283737339276724 ) ) ) )",
+   "scaled": "eventually[123.81753381546547:end_trace] ( ( ( pi[0][15] < 0.14212724837338053 ) and eventually[96.3525723486628:end_trace] ( ( pi[0][25] < 45.5107272106981 ) ) ) )",
+   "length": 5
+  },
+  {
+   "formula_index": 8,
+   "batch": [
+    1400,
+    1600
+   ],
+   "n_safe": 191,
+   "n_unsafe": 9,
+   "cost": 0.12333376785344058,
+   "train_msc": 0.01,
+   "changes": 50,
+   "seconds": 7.739126682281494,
+   "normalized": "eventually ( ( not ( ( pi[0][25] < 0.0 ) or ( pi[0][19] < 0.4139741092961773 ) ) and ( pi[0][28] < 0.9776376476031983 ) ) )",
+   "scaled": "eventually ( ( not ( ( pi[0][25] < 0.0 ) or ( pi[0][19] < 2.069870546480886 ) ) and ( pi[0][28] < 64.86296480659169 ) ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 9,
+   "batch": [
+    1600,
+    1800
+   ],
+   "n_safe": 187,
+   "n_unsafe": 13,
+   "cost": 0.39866301084020644,
+   "train_msc": 0.25,
+   "changes": 50,
+   "seconds": 5.612968921661377,
+   "normalized": "always[199.96536845571177:end_trace] ( eventually ( always ( ( always ( ( pi[0][17] < 0.9442719099991588 ) ) and ( pi[0][25] < 0.7643889888386353 ) ) ) ) )",
+   "scaled": "always[199.96536845571177:end_trace] ( eventually ( always ( ( always ( ( pi[0][17] < 14.990080256463768 ) ) and ( pi[0][25] < 246.8976433948792 ) ) ) ) )",
+   "length": 7
+  },
+  {
+   "formula_index": 10,
+   "batch": [
+    1800,
+    2000
+   ],
+   "n_safe": 188,
+   "n_unsafe": 12,
+   "cost": 0.10498984461536172,
+   "train_msc": 0.005,
+   "changes": 14,
+   "seconds": 1.460319995880127,
+   "normalized": "not ( ( always[199.96536889449487:end_trace] ( ( pi[0][19] < 0.5566869774359432 ) ) and ( pi[0][27] < 0.8320854492434744 ) ) and ( pi[0][21] < 0.8168800285889947 ) )",
+   "scaled": "not ( ( always[199.96536889449487:end_trace] ( ( pi[0][19] < 2.783434887179716 ) ) and ( pi[0][27] < 38198.69274428956 ) ) and ( pi[0][21] < 5368.0237725489615 ) )",
+   "length": 7
+  }
+ ]
+}
